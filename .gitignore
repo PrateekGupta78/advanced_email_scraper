@@ -1,0 +1,13 @@
+# Python cache files
+pycache/
+*.pyc
+
+# Test files
+test_*.py
+*_test.py
+
+# Temporary / raw output files
+data/raw_emails.csv
+
+# System files
+.DS_Store
